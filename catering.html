@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catering &amp; Events | TastePoint Restaurant</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="catering.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="logo" aria-label="TastePoint Restaurant Home">
+        <svg class="logo-svg" width="215" height="44" viewBox="0 0 215 44" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="TastePoint Restaurant Logo">
+          <path d="M22 2C24.5 6.5 28.5 9.2 28.5 13.5C28.5 16.5 26.3 18.8 23.5 19.3C24.5 17.5 24.2 15.2 22.5 13.6C21.2 15.3 20.6 17.2 21.3 19.3C18.3 18.8 16 16.3 16 13.2C16 9.5 19.6 6.8 22 2Z" fill="#F39C12"/>
+          <path d="M22 12C13.7 12 7 18.5 7 26.6C7 34.4 18.8 41.8 21.3 43.3C21.7 43.6 22.3 43.6 22.7 43.3C25.2 41.8 37 34.4 37 26.6C37 18.5 30.3 12 22 12Z" fill="#D9534F"/>
+          <circle cx="22" cy="26" r="10.5" fill="#FFFFFF"/>
+          <g stroke="#2C3E50" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="16.5" y1="20.5" x2="27.5" y2="31.5"/>
+            <path d="M15 22L17.5 19.5M16.5 23.5L19 21M18 25L20.5 22.5"/>
+            <line x1="27.5" y1="20.5" x2="16.5" y2="31.5"/>
+            <path d="M25.5 22.5L28 20C28.8 20.8 28.8 22.2 27.8 23.2L26.5 24.5"/>
+          </g>
+          <text x="45" y="31" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="25" font-weight="800" letter-spacing="-0.5">
+            <tspan fill="#2C3E50">Taste</tspan><tspan fill="#D9534F">Point</tspan>
+          </text>
+        </svg>
+      </a>
+      <button class="menu-toggle" id="mobile-menu" aria-label="Toggle Menu">☰</button>
+      <nav class="nav-links" id="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="menu.html">Menu</a>
+        <a href="catering.html" class="active">Catering</a>
+        <a href="order.html">Order Online</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1>Catering &amp; Events</h1>
+      <p>Group packages for Freetown events, celebrations, and campus gatherings.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="grid-3">
+        <article class="panel-card">
+          <h3>Campus &amp; Team Pack</h3>
+          <p class="price">SLE 1,500</p>
+          <p>Feeds 15–20 guests with Salone rice, stew, and local drinks.</p>
+          <button type="button" class="btn btn-primary select-pkg" data-pkg="Campus & Team Pack (SLE 1,500)">Request Quote</button>
+        </article>
+        <article class="panel-card featured">
+          <h3>Classic Feast Package</h3>
+          <p class="price">SLE 3,200</p>
+          <p>Feeds 30–40 guests with two stews, grilled protein, and drinks.</p>
+          <button type="button" class="btn btn-primary select-pkg" data-pkg="Classic Feast Package (SLE 3,200)">Request Quote</button>
+        </article>
+        <article class="panel-card">
+          <h3>Custom Event Buffet</h3>
+          <p class="price">SLE 5,500+</p>
+          <p>Tailored setup for 50+ guests in Freetown.</p>
+          <button type="button" class="btn btn-primary select-pkg" data-pkg="Custom Event Buffet (SLE 5,500+)">Request Quote</button>
+        </article>
+      </div>
+
+      <form id="catering-form" class="panel-card form-card">
+        <h2>Request a Catering Quote</h2>
+        <div class="form-row">
+          <input type="text" id="catering-name" placeholder="Full Name" required />
+          <input type="tel" id="catering-phone" placeholder="+232 76 000 000" required />
+        </div>
+        <div class="form-row">
+          <input type="date" id="catering-date" required />
+          <select id="catering-pkg">
+            <option value="Campus & Team Pack (SLE 1,500)">Campus &amp; Team Pack — SLE 1,500</option>
+            <option value="Classic Feast Package (SLE 3,200)" selected>Classic Feast Package — SLE 3,200</option>
+            <option value="Custom Event Buffet (SLE 5,500+)">Custom Event Buffet — SLE 5,500+</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary">Submit Quote Request</button>
+        <p id="catering-status" class="status-msg"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">🍴 TastePoint</a>
+          <p>Fresh Sierra Leonean meals, local drinks, and group catering prepared daily in Freetown.</p>
+          <span class="footer-tagline">Good Food. Happy People.</span>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="menu.html">Our Menu</a></li>
+            <li><a href="catering.html">Catering</a></li>
+            <li><a href="order.html">Order Online</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Opening Hours</h4>
+          <div class="footer-info">
+            <p>Mon – Sat: 8:00 AM – 9:00 PM</p>
+            <p>Sunday: 11:00 AM – 8:00 PM</p>
+            <p>Dine-in, Pickup &amp; Delivery</p>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Visit &amp; Contact</h4>
+          <div class="footer-info">
+            <p>Jui Junction, Freetown, Sierra Leone</p>
+            <p>Phone: +232 76 123 456</p>
+            <p>Email: info@tastepoint.com</p>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 TastePoint Restaurant. All rights reserved.</span>
+        <span>Serving Freetown with Pride</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="catering.js"></script>
+</body>
+</html>
