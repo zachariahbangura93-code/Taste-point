@@ -1,39 +1,32 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>TastePoint Restaurant | Home</title>
-  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TastePoint Restaurant | Jui Junction, Freetown</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="index.css" />
 </head>
 <body>
-
-  <!-- Header / Navigation -->
+  <!-- HEADER -->
   <header class="site-header">
     <div class="container navbar">
-     <a href="index.html" class="logo" aria-label="TastePoint Restaurant Home">
-  <svg class="logo-svg" width="215" height="44" viewBox="0 0 215 44" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="TastePoint Restaurant Logo">
-    <!-- Golden Flame -->
-    <path d="M22 2C24.5 6.5 28.5 9.2 28.5 13.5C28.5 16.5 26.3 18.8 23.5 19.3C24.5 17.5 24.2 15.2 22.5 13.6C21.2 15.3 20.6 17.2 21.3 19.3C18.3 18.8 16 16.3 16 13.2C16 9.5 19.6 6.8 22 2Z" fill="#F39C12"/>
-    <!-- Red Location Pin -->
-    <path d="M22 12C13.7 12 7 18.5 7 26.6C7 34.4 18.8 41.8 21.3 43.3C21.7 43.6 22.3 43.6 22.7 43.3C25.2 41.8 37 34.4 37 26.6C37 18.5 30.3 12 22 12Z" fill="#D9534F"/>
-    <!-- White Inner Circle -->
-    <circle cx="22" cy="26" r="10.5" fill="#FFFFFF"/>
-    <!-- Crossed Fork & Knife -->
-    <g stroke="#2C3E50" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
-      <!-- Fork -->
-      <line x1="16.5" y1="20.5" x2="27.5" y2="31.5"/>
-      <path d="M15 22L17.5 19.5M16.5 23.5L19 21M18 25L20.5 22.5"/>
-      <!-- Knife -->
-      <line x1="27.5" y1="20.5" x2="16.5" y2="31.5"/>
-      <path d="M25.5 22.5L28 20C28.8 20.8 28.8 22.2 27.8 23.2L26.5 24.5"/>
-    </g>
-    <!-- Brand Text: TastePoint -->
-    <text x="45" y="31" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="25" font-weight="800" letter-spacing="-0.5">
-      <tspan fill="#2C3E50">Taste</tspan><tspan fill="#D9534F">Point</tspan>
-    </text>
-  </svg>
-</a>
+      <a href="index.html" class="logo" aria-label="TastePoint Restaurant Home">
+        <svg class="logo-svg" width="215" height="44" viewBox="0 0 215 44" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="TastePoint Restaurant Logo">
+          <path d="M22 2C24.5 6.5 28.5 9.2 28.5 13.5C28.5 16.5 26.3 18.8 23.5 19.3C24.5 17.5 24.2 15.2 22.5 13.6C21.2 15.3 20.6 17.2 21.3 19.3C18.3 18.8 16 16.3 16 13.2C16 9.5 19.6 6.8 22 2Z" fill="#F39C12"/>
+          <path d="M22 12C13.7 12 7 18.5 7 26.6C7 34.4 18.8 41.8 21.3 43.3C21.7 43.6 22.3 43.6 22.7 43.3C25.2 41.8 37 34.4 37 26.6C37 18.5 30.3 12 22 12Z" fill="#D9534F"/>
+          <circle cx="22" cy="26" r="10.5" fill="#FFFFFF"/>
+          <g stroke="#2C3E50" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="16.5" y1="20.5" x2="27.5" y2="31.5"/>
+            <path d="M15 22L17.5 19.5M16.5 23.5L19 21M18 25L20.5 22.5"/>
+            <line x1="27.5" y1="20.5" x2="16.5" y2="31.5"/>
+            <path d="M25.5 22.5L28 20C28.8 20.8 28.8 22.2 27.8 23.2L26.5 24.5"/>
+          </g>
+          <text x="45" y="31" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="25" font-weight="800" letter-spacing="-0.5">
+            <tspan fill="#2C3E50">Taste</tspan><tspan fill="#D9534F">Point</tspan>
+          </text>
+        </svg>
+      </a>
       <button class="menu-toggle" id="mobile-menu" aria-label="Toggle Menu">☰</button>
       <nav class="nav-links" id="nav-links">
         <a href="index.html" class="active">Home</a>
@@ -46,91 +39,108 @@
     </div>
   </header>
 
-  <!-- Hero Section -->
-  <section class="hero">
+  <!-- HERO SECTION WITH BACKGROUND IMAGE -->
+  <section class="home-hero">
     <div class="container">
       <h1>Good Food Brings People Together</h1>
-      <p>Fresh Meals • Great Taste • Always</p>
-      <a href="order.html" class="btn btn-primary">Order Now</a>
-    </div>
-  </section>
-
-  <!-- Popular Meals Section -->
-  <section class="container">
-    <h2 class="section-title">TastePoint's Fan Favorites</h2>
-    <div class="grid-4">
-
-      <!-- Cassava Leaves -->
-      <div class="card">
-        <img src="https://tse2.mm.bing.net/th/id/OIP.lKQ93GDKcyVCWMlZ_or_DQHaIJ?r=0&pid=ImgDet&w=178&h=195&c=7&dpr=1.5&o=7&rm=3" alt="Cassava Leaves">
-        <div class="card-body">
-          <h3 class="card-title">Cassava Leaves</h3>
-          <p class="card-text">Traditional cassava leaves stew served with warm rice.</p>
-          <div class="card-price">SLE 80</div>
-          <a href="menu.html" class="btn btn-primary">Order Now</a>
-        </div>
-      </div>
-
-      <!-- Groundnut Soup -->
-      <div class="card">
-        <img src="https://tse4.mm.bing.net/th/id/OIP.zi5g0t5GreHIQQsiiPvFLAHaHa?r=0&w=720&h=720&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Groundnut Soup">
-        <div class="card-body">
-          <h3 class="card-title">Groundnut Soup</h3>
-          <p class="card-text">Rice and creamy groundnut stew served with tender chicken.</p>
-          <div class="card-price">SLE 80</div>
-          <a href="menu.html" class="btn btn-primary">Order Now</a>
-        </div>
-      </div>
-
-      <!-- Potato Leaves -->
-      <div class="card">
-        <img src="https://tse4.mm.bing.net/th/id/OIP.lrSFCjfoME3vhu6ffKhehgHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Potato Leaves">
-        <div class="card-body">
-          <h3 class="card-title">Potato Leaves</h3>
-          <p class="card-text">Flavourful potato leaves stew cooked with local spices.</p>
-          <div class="card-price">SLE 80</div>
-          <a href="menu.html" class="btn btn-primary">Order Now</a>
-        </div>
-      </div>
-
-      <!-- Salone Jollof Rice -->
-      <div class="card">
-        <img src="https://tse2.mm.bing.net/th/id/OIP.u976Q64g7WHIxW5aQUx0QgHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Salone Jollof Rice">
-        <div class="card-body">
-          <h3 class="card-title">Salone Jollof Rice</h3>
-          <p class="card-text">Local style jollof rice with rich tomato and spice flavours.</p>
-          <div class="card-price">SLE 85</div>
-          <a href="menu.html" class="btn btn-primary">Order Now</a>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- Why Choose Us -->
-  <section class="container">
-    <h2 class="section-title">Why Choose TastePoint?</h2>
-    <div class="features-grid">
-      <div class="feature-box">
-        <h3>🍲 Delicious Food</h3>
-        <p>Fresh local ingredients prepared daily.</p>
-      </div>
-      <div class="feature-box">
-        <h3>⚡ Fast Service</h3>
-        <p>Quick preparation for dine-in &amp; delivery.</p>
-      </div>
-      <div class="feature-box">
-        <h3>🥇 Quality Ingredients</h3>
-        <p>Authentic African &amp; local recipes.</p>
-      </div>
-      <div class="feature-box">
-        <h3>📱 Convenient Ordering</h3>
-        <p>Easy online order processing.</p>
+      <p>Fresh Sierra Leonean Meals • Great Taste • Daily Prepared — Jui Junction, Freetown</p>
+      <div class="hero-actions">
+        <a href="menu.html" class="btn btn-secondary">Explore Menu</a>
+        <a href="order.html" class="btn btn-primary">Order Online Now</a>
       </div>
     </div>
   </section>
 
- <!-- Footer -->
+  <!-- FAN FAVORITES SECTION WITH DISH PICTURES -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>TastePoint's Fan Favorites</h2>
+        <p>Authentic local stews and dishes priced in SLE, prepared fresh every morning.</p>
+      </div>
+      <div class="grid-4" id="home-favorites">
+        <!-- Cassava Leaves Card -->
+        <article class="fav-card">
+          <div class="fav-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80" alt="Sierra Leonean Cassava Leaves with Rice" class="fav-img">
+            <span class="fav-badge">Most Popular</span>
+          </div>
+          <div class="fav-content">
+            <h3>Cassava Leaves &amp; Rice</h3>
+            <p>Traditional finely pounded cassava leaf stew with palm oil, fish, meat, and local spices served over rice.</p>
+            <div class="fav-footer">
+              <span class="fav-price">SLE 80</span>
+              <a href="order.html" class="btn btn-primary btn-sm">Order Now</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Groundnut Soup Card -->
+        <article class="fav-card">
+          <div class="fav-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=600&q=80" alt="Groundnut Peanut Stew with Chicken" class="fav-img">
+            <span class="fav-badge">Rich &amp; Savory</span>
+          </div>
+          <div class="fav-content">
+            <h3>Groundnut Soup &amp; Rice</h3>
+            <p>Creamy roasted peanut stew cooked with tender chicken, fish, and authentic Sierra Leonean spices.</p>
+            <div class="fav-footer">
+              <span class="fav-price">SLE 80</span>
+              <a href="order.html" class="btn btn-primary btn-sm">Order Now</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Potato Leaves Card -->
+        <article class="fav-card">
+          <div class="fav-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&w=600&q=80" alt="Sierra Leonean Potato Leaves Stew" class="fav-img">
+            <span class="fav-badge">Fresh Greens</span>
+          </div>
+          <div class="fav-content">
+            <h3>Potato Leaves &amp; Rice</h3>
+            <p>Sautéed tender sweet potato leaves simmered in palm oil with smoked fish, beef, and spicy peppers.</p>
+            <div class="fav-footer">
+              <span class="fav-price">SLE 80</span>
+              <a href="order.html" class="btn btn-primary btn-sm">Order Now</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Salone Jollof Rice Card -->
+        <article class="fav-card">
+          <div class="fav-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?auto=format&fit=crop&w=600&q=80" alt="Sierra Leonean Jollof Rice with Fried Plantain" class="fav-img">
+            <span class="fav-badge">Chef's Special</span>
+          </div>
+          <div class="fav-content">
+            <h3>Salone Jollof Rice</h3>
+            <p>Rich, smoky tomato-spiced jollof rice served with fried sweet plantains, chicken, and fresh side salad.</p>
+            <div class="fav-footer">
+              <span class="fav-price">SLE 85</span>
+              <a href="order.html" class="btn btn-primary btn-sm">Order Now</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROMO BANNER SECTION -->
+  <section class="promo-banner">
+    <div class="container promo-content">
+      <div class="promo-text">
+        <h2>Planning a Gathering or Campus Event?</h2>
+        <p>TastePoint caters to university societies, department functions, and family celebrations around Jui Junction with custom packages starting at SLE 1,500.</p>
+        <a href="catering.html" class="btn btn-primary">View Catering Packages</a>
+      </div>
+      <div class="promo-image-box">
+        <img src="https://images.unsplash.com/photo-1555244162-803834f70033?auto=format&fit=crop&w=600&q=80" alt="Catering Food Trays and Buffet Service" class="promo-img">
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
   <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
@@ -139,7 +149,6 @@
           <p>Fresh Sierra Leonean meals, local drinks, and group catering prepared daily in Freetown.</p>
           <span class="footer-tagline">Good Food. Happy People.</span>
         </div>
-
         <div class="footer-col">
           <h4>Quick Links</h4>
           <ul class="footer-links">
@@ -151,7 +160,6 @@
             <li><a href="contact.html">Contact</a></li>
           </ul>
         </div>
-
         <div class="footer-col">
           <h4>Opening Hours</h4>
           <div class="footer-info">
@@ -160,7 +168,6 @@
             <p>Dine-in, Pickup &amp; Delivery</p>
           </div>
         </div>
-
         <div class="footer-col">
           <h4>Visit &amp; Contact</h4>
           <div class="footer-info">
@@ -170,10 +177,13 @@
           </div>
         </div>
       </div>
-
       <div class="footer-bottom">
         <span>&copy; 2026 TastePoint Restaurant. All rights reserved.</span>
         <span>Serving Freetown with Pride</span>
       </div>
     </div>
   </footer>
+
+  <script src="index.js"></script>
+</body>
+</html>
