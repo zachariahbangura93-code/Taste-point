@@ -1,50 +1,189 @@
-.order-grid {
-  display: grid;
-  grid-template-columns: 1.4fr 1fr;
-  gap: 20px;
-}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TastePoint Restaurant | Jui Junction, Freetown</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="logo" aria-label="TastePoint Restaurant Home">
+        <svg class="logo-svg" width="215" height="44" viewBox="0 0 215 44" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="TastePoint Restaurant Logo">
+          <path d="M22 2C24.5 6.5 28.5 9.2 28.5 13.5C28.5 16.5 26.3 18.8 23.5 19.3C24.5 17.5 24.2 15.2 22.5 13.6C21.2 15.3 20.6 17.2 21.3 19.3C18.3 18.8 16 16.3 16 13.2C16 9.5 19.6 6.8 22 2Z" fill="#F39C12"/>
+          <path d="M22 12C13.7 12 7 18.5 7 26.6C7 34.4 18.8 41.8 21.3 43.3C21.7 43.6 22.3 43.6 22.7 43.3C25.2 41.8 37 34.4 37 26.6C37 18.5 30.3 12 22 12Z" fill="#D9534F"/>
+          <circle cx="22" cy="26" r="10.5" fill="#FFFFFF"/>
+          <g stroke="#2C3E50" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="16.5" y1="20.5" x2="27.5" y2="31.5"/>
+            <path d="M15 22L17.5 19.5M16.5 23.5L19 21M18 25L20.5 22.5"/>
+            <line x1="27.5" y1="20.5" x2="16.5" y2="31.5"/>
+            <path d="M25.5 22.5L28 20C28.8 20.8 28.8 22.2 27.8 23.2L26.5 24.5"/>
+          </g>
+          <text x="45" y="31" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="25" font-weight="800" letter-spacing="-0.5">
+            <tspan fill="#2C3E50">Taste</tspan><tspan fill="#D9534F">Point</tspan>
+          </text>
+        </svg>
+      </a>
+      <button class="menu-toggle" id="mobile-menu" aria-label="Toggle Menu">☰</button>
+      <nav class="nav-links" id="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="menu.html">Menu</a>
+        <a href="catering.html">Catering</a>
+        <a href="order.html">Order Online</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
 
-.panel-card {
-  background: #ffffff;
-  border-radius: 10px;
-  padding: 22px;
-  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-}
+  <!-- HERO SECTION WITH BACKGROUND IMAGE -->
+  <section class="home-hero">
+    <div class="container">
+      <h1>Good Food Brings People Together</h1>
+      <p>Fresh Sierra Leonean Meals • Great Taste • Daily Prepared — Jui Junction, Freetown</p>
+      <div class="hero-actions">
+        <a href="menu.html" class="btn btn-secondary">Explore Menu</a>
+        <a href="order.html" class="btn btn-primary">Order Online Now</a>
+      </div>
+    </div>
+  </section>
 
-.price {
-  color: #d9534f;
-  font-weight: 700;
-  font-size: 1.15rem;
-}
+  <!-- FAN FAVORITES SECTION WITH DISH PICTURES -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>TastePoint's Fan Favorites</h2>
+        <p>Authentic local stews and dishes priced in SLE, prepared fresh every morning.</p>
+      </div>
+      <div class="grid-4" id="home-favorites">
+        <!-- Cassava Leaves Card -->
+        <article class="fav-card">
+          <div class="fav-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80" alt="Sierra Leonean Cassava Leaves with Rice" class="fav-img">
+            <span class="fav-badge">Most Popular</span>
+          </div>
+          <div class="fav-content">
+            <h3>Cassava Leaves &amp; Rice</h3>
+            <p>Traditional finely pounded cassava leaf stew with palm oil, fish, meat, and local spices served over rice.</p>
+            <div class="fav-footer">
+              <span class="fav-price">SLE 80</span>
+              <a href="order.html" class="btn btn-primary btn-sm">Order Now</a>
+            </div>
+          </div>
+        </article>
 
-input {
-  padding: 10px 12px;
-  border: 1px solid #cbd5e1;
-  border-radius: 6px;
-}
+        <!-- Groundnut Soup Card -->
+        <article class="fav-card">
+          <div class="fav-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=600&q=80" alt="Groundnut Peanut Stew with Chicken" class="fav-img">
+            <span class="fav-badge">Rich &amp; Savory</span>
+          </div>
+          <div class="fav-content">
+            <h3>Groundnut Soup &amp; Rice</h3>
+            <p>Creamy roasted peanut stew cooked with tender chicken, fish, and authentic Sierra Leonean spices.</p>
+            <div class="fav-footer">
+              <span class="fav-price">SLE 80</span>
+              <a href="order.html" class="btn btn-primary btn-sm">Order Now</a>
+            </div>
+          </div>
+        </article>
 
-.cart-table {
-  width: 100%;
-  border-collapse: collapse;
-}
+        <!-- Potato Leaves Card -->
+        <article class="fav-card">
+          <div class="fav-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&w=600&q=80" alt="Sierra Leonean Potato Leaves Stew" class="fav-img">
+            <span class="fav-badge">Fresh Greens</span>
+          </div>
+          <div class="fav-content">
+            <h3>Potato Leaves &amp; Rice</h3>
+            <p>Sautéed tender sweet potato leaves simmered in palm oil with smoked fish, beef, and spicy peppers.</p>
+            <div class="fav-footer">
+              <span class="fav-price">SLE 80</span>
+              <a href="order.html" class="btn btn-primary btn-sm">Order Now</a>
+            </div>
+          </div>
+        </article>
 
-.cart-table th,
-.cart-table td {
-  padding: 10px;
-  border-bottom: 1px solid #e2e8f0;
-  text-align: left;
-}
+        <!-- Salone Jollof Rice Card -->
+        <article class="fav-card">
+          <div class="fav-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?auto=format&fit=crop&w=600&q=80" alt="Sierra Leonean Jollof Rice with Fried Plantain" class="fav-img">
+            <span class="fav-badge">Chef's Special</span>
+          </div>
+          <div class="fav-content">
+            <h3>Salone Jollof Rice</h3>
+            <p>Rich, smoky tomato-spiced jollof rice served with fried sweet plantains, chicken, and fresh side salad.</p>
+            <div class="fav-footer">
+              <span class="fav-price">SLE 85</span>
+              <a href="order.html" class="btn btn-primary btn-sm">Order Now</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
 
-.status-msg {
-  color: #15803d;
-  font-weight: 600;
-}
+  <!-- PROMO BANNER SECTION -->
+  <section class="promo-banner">
+    <div class="container promo-content">
+      <div class="promo-text">
+        <h2>Planning a Gathering or Campus Event?</h2>
+        <p>TastePoint caters to university societies, department functions, and family celebrations around Jui Junction with custom packages starting at SLE 1,500.</p>
+        <a href="catering.html" class="btn btn-primary">View Catering Packages</a>
+      </div>
+      <div class="promo-image-box">
+        <img src="https://images.unsplash.com/photo-1555244162-803834f70033?auto=format&fit=crop&w=600&q=80" alt="Catering Food Trays and Buffet Service" class="promo-img">
+      </div>
+    </div>
+  </section>
 
-@media (max-width: 900px) {
-  .order-grid {
-    grid-template-columns: 1fr;
-  }
-}
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">🍴 TastePoint</a>
+          <p>Fresh Sierra Leonean meals, local drinks, and group catering prepared daily in Freetown.</p>
+          <span class="footer-tagline">Good Food. Happy People.</span>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="menu.html">Our Menu</a></li>
+            <li><a href="catering.html">Catering</a></li>
+            <li><a href="order.html">Order Online</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Opening Hours</h4>
+          <div class="footer-info">
+            <p>Mon – Sat: 8:00 AM – 9:00 PM</p>
+            <p>Sunday: 11:00 AM – 8:00 PM</p>
+            <p>Dine-in, Pickup &amp; Delivery</p>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Visit &amp; Contact</h4>
+          <div class="footer-info">
+            <p>Jui Junction, Freetown, Sierra Leone</p>
+            <p>Phone: +232 76 123 456</p>
+            <p>Email: info@tastepoint.com</p>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 TastePoint Restaurant. All rights reserved.</span>
+        <span>Serving Freetown with Pride</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="index.js"></script>
+</body>
+</html>
