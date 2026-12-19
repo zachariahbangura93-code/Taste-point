@@ -1,195 +1,179 @@
-.home-hero {
-  background: linear-gradient(rgba(44, 62, 80, 0.75), rgba(44, 62, 80, 0.75)),
-    url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1400&q=80") center/cover no-repeat;
-  color: #ffffff;
-  padding: 100px 0;
-  text-align: center;
-}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TastePoint Restaurant | Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
-.home-hero h1 {
-  font-size: 2.8rem;
-  margin-bottom: 15px;
-  font-weight: 800;
-  text-shadow: 0 2px 4px rgba(0,0,0,0.3);
-}
+  <!-- Header / Navigation -->
+  <header class="site-header">
+    <div class="container navbar">
+     <a href="index.html" class="logo" aria-label="TastePoint Restaurant Home">
+  <svg class="logo-svg" width="215" height="44" viewBox="0 0 215 44" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="TastePoint Restaurant Logo">
+    <!-- Golden Flame -->
+    <path d="M22 2C24.5 6.5 28.5 9.2 28.5 13.5C28.5 16.5 26.3 18.8 23.5 19.3C24.5 17.5 24.2 15.2 22.5 13.6C21.2 15.3 20.6 17.2 21.3 19.3C18.3 18.8 16 16.3 16 13.2C16 9.5 19.6 6.8 22 2Z" fill="#F39C12"/>
+    <!-- Red Location Pin -->
+    <path d="M22 12C13.7 12 7 18.5 7 26.6C7 34.4 18.8 41.8 21.3 43.3C21.7 43.6 22.3 43.6 22.7 43.3C25.2 41.8 37 34.4 37 26.6C37 18.5 30.3 12 22 12Z" fill="#D9534F"/>
+    <!-- White Inner Circle -->
+    <circle cx="22" cy="26" r="10.5" fill="#FFFFFF"/>
+    <!-- Crossed Fork & Knife -->
+    <g stroke="#2C3E50" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+      <!-- Fork -->
+      <line x1="16.5" y1="20.5" x2="27.5" y2="31.5"/>
+      <path d="M15 22L17.5 19.5M16.5 23.5L19 21M18 25L20.5 22.5"/>
+      <!-- Knife -->
+      <line x1="27.5" y1="20.5" x2="16.5" y2="31.5"/>
+      <path d="M25.5 22.5L28 20C28.8 20.8 28.8 22.2 27.8 23.2L26.5 24.5"/>
+    </g>
+    <!-- Brand Text: TastePoint -->
+    <text x="45" y="31" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="25" font-weight="800" letter-spacing="-0.5">
+      <tspan fill="#2C3E50">Taste</tspan><tspan fill="#D9534F">Point</tspan>
+    </text>
+  </svg>
+</a>
+      <button class="menu-toggle" id="mobile-menu" aria-label="Toggle Menu">☰</button>
+      <nav class="nav-links" id="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="menu.html">Menu</a>
+        <a href="catering.html">Catering</a>
+        <a href="order.html">Order Online</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
 
-.home-hero p {
-  font-size: 1.2rem;
-  margin-bottom: 30px;
-  color: #f1f5f9;
-}
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <h1>Good Food Brings People Together</h1>
+      <p>Fresh Meals • Great Taste • Always</p>
+      <a href="order.html" class="btn btn-primary">Order Now</a>
+    </div>
+  </section>
 
-.hero-actions {
-  display: flex;
-  justify-content: center;
-  gap: 15px;
-  flex-wrap: wrap;
-}
+  <!-- Popular Meals Section -->
+  <section class="container">
+    <h2 class="section-title">TastePoint's Fan Favorites</h2>
+    <div class="grid-4">
 
-.hero-actions .btn-secondary {
-  background: transparent;
-  color: #ffffff;
-  border: 2px solid #ffffff;
-}
+      <!-- Cassava Leaves -->
+      <div class="card">
+        <img src="https://tse2.mm.bing.net/th/id/OIP.lKQ93GDKcyVCWMlZ_or_DQHaIJ?r=0&pid=ImgDet&w=178&h=195&c=7&dpr=1.5&o=7&rm=3" alt="Cassava Leaves">
+        <div class="card-body">
+          <h3 class="card-title">Cassava Leaves</h3>
+          <p class="card-text">Traditional cassava leaves stew served with warm rice.</p>
+          <div class="card-price">SLE 80</div>
+          <a href="menu.html" class="btn btn-primary">Order Now</a>
+        </div>
+      </div>
 
-.hero-actions .btn-secondary:hover {
-  background: #ffffff;
-  color: var(--secondary);
-}
+      <!-- Groundnut Soup -->
+      <div class="card">
+        <img src="https://tse4.mm.bing.net/th/id/OIP.zi5g0t5GreHIQQsiiPvFLAHaHa?r=0&w=720&h=720&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Groundnut Soup">
+        <div class="card-body">
+          <h3 class="card-title">Groundnut Soup</h3>
+          <p class="card-text">Rice and creamy groundnut stew served with tender chicken.</p>
+          <div class="card-price">SLE 80</div>
+          <a href="menu.html" class="btn btn-primary">Order Now</a>
+        </div>
+      </div>
 
-.grid-4 {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 24px;
-  margin-top: 20px;
-}
+      <!-- Potato Leaves -->
+      <div class="card">
+        <img src="https://tse4.mm.bing.net/th/id/OIP.lrSFCjfoME3vhu6ffKhehgHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Potato Leaves">
+        <div class="card-body">
+          <h3 class="card-title">Potato Leaves</h3>
+          <p class="card-text">Flavourful potato leaves stew cooked with local spices.</p>
+          <div class="card-price">SLE 80</div>
+          <a href="menu.html" class="btn btn-primary">Order Now</a>
+        </div>
+      </div>
 
-.fav-card {
-  background: #ffffff;
-  border-radius: 12px;
-  overflow: hidden;
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
-  display: flex;
-  flex-direction: column;
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
+      <!-- Salone Jollof Rice -->
+      <div class="card">
+        <img src="https://tse2.mm.bing.net/th/id/OIP.u976Q64g7WHIxW5aQUx0QgHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Salone Jollof Rice">
+        <div class="card-body">
+          <h3 class="card-title">Salone Jollof Rice</h3>
+          <p class="card-text">Local style jollof rice with rich tomato and spice flavours.</p>
+          <div class="card-price">SLE 85</div>
+          <a href="menu.html" class="btn btn-primary">Order Now</a>
+        </div>
+      </div>
 
-.fav-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
-}
+    </div>
+  </section>
 
-.fav-img-wrapper {
-  position: relative;
-  width: 100%;
-  height: 180px;
-  overflow: hidden;
-}
+  <!-- Why Choose Us -->
+  <section class="container">
+    <h2 class="section-title">Why Choose TastePoint?</h2>
+    <div class="features-grid">
+      <div class="feature-box">
+        <h3>🍲 Delicious Food</h3>
+        <p>Fresh local ingredients prepared daily.</p>
+      </div>
+      <div class="feature-box">
+        <h3>⚡ Fast Service</h3>
+        <p>Quick preparation for dine-in &amp; delivery.</p>
+      </div>
+      <div class="feature-box">
+        <h3>🥇 Quality Ingredients</h3>
+        <p>Authentic African &amp; local recipes.</p>
+      </div>
+      <div class="feature-box">
+        <h3>📱 Convenient Ordering</h3>
+        <p>Easy online order processing.</p>
+      </div>
+    </div>
+  </section>
 
-.fav-img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: transform 0.3s ease;
-}
+ <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">🍴 TastePoint</a>
+          <p>Fresh Sierra Leonean meals, local drinks, and group catering prepared daily in Freetown.</p>
+          <span class="footer-tagline">Good Food. Happy People.</span>
+        </div>
 
-.fav-card:hover .fav-img {
-  transform: scale(1.05);
-}
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="menu.html">Our Menu</a></li>
+            <li><a href="catering.html">Catering</a></li>
+            <li><a href="order.html">Order Online</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
 
-.fav-badge {
-  position: absolute;
-  top: 12px;
-  left: 12px;
-  background: var(--accent, #f39c12);
-  color: #ffffff;
-  padding: 4px 10px;
-  font-size: 0.75rem;
-  font-weight: 700;
-  border-radius: 20px;
-}
+        <div class="footer-col">
+          <h4>Opening Hours</h4>
+          <div class="footer-info">
+            <p>Mon – Sat: 8:00 AM – 9:00 PM</p>
+            <p>Sunday: 11:00 AM – 8:00 PM</p>
+            <p>Dine-in, Pickup &amp; Delivery</p>
+          </div>
+        </div>
 
-.fav-content {
-  padding: 18px;
-  display: flex;
-  flex-direction: column;
-  flex-grow: 1;
-}
+        <div class="footer-col">
+          <h4>Visit &amp; Contact</h4>
+          <div class="footer-info">
+            <p>Jui Junction, Freetown, Sierra Leone</p>
+            <p>Phone: +232 76 123 456</p>
+            <p>Email: info@tastepoint.com</p>
+          </div>
+        </div>
+      </div>
 
-.fav-content h3 {
-  font-size: 1.15rem;
-  color: var(--secondary);
-  margin-bottom: 8px;
-  font-weight: 700;
-}
-
-.fav-content p {
-  font-size: 0.9rem;
-  color: #64748b;
-  margin-bottom: 16px;
-  line-height: 1.4;
-  flex-grow: 1;
-}
-
-.fav-footer {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  border-top: 1px solid #f1f5f9;
-  padding-top: 12px;
-}
-
-.fav-price {
-  color: var(--primary, #d9534f);
-  font-size: 1.15rem;
-  font-weight: 700;
-}
-
-.promo-banner {
-  background: #f8fafc;
-  border-top: 1px solid #e2e8f0;
-  border-bottom: 1px solid #e2e8f0;
-  padding: 50px 0;
-  margin-top: 40px;
-}
-
-.promo-content {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 40px;
-}
-
-.promo-text {
-  flex: 1;
-}
-
-.promo-text h2 {
-  font-size: 2rem;
-  color: var(--secondary);
-  margin-bottom: 12px;
-  font-weight: 700;
-}
-
-.promo-text p {
-  font-size: 1.05rem;
-  color: #475569;
-  margin-bottom: 24px;
-}
-
-.promo-image-box {
-  flex: 1;
-  max-width: 500px;
-  height: 280px;
-  border-radius: 12px;
-  overflow: hidden;
-  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
-}
-
-.promo-img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-@media (max-width: 1024px) {
-  .grid-4 {
-    grid-template-columns: repeat(2, 1fr);
-  }
-  .promo-content {
-    flex-direction: column;
-    text-align: center;
-  }
-  .promo-image-box {
-    max-width: 100%;
-  }
-}
-
-@media (max-width: 640px) {
-  .grid-4 {
-    grid-template-columns: 1fr;
-  }
-  .home-hero h1 {
-    font-size: 2rem;
-  }
-}
+      <div class="footer-bottom">
+        <span>&copy; 2026 TastePoint Restaurant. All rights reserved.</span>
+        <span>Serving Freetown with Pride</span>
+      </div>
+    </div>
+  </footer>
